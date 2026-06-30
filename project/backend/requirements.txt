@@ -1,0 +1,9 @@
+flask==3.0.3
+flask-cors==4.0.1
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+prophet==1.1.5
+cmdstanpy==1.2.2
+openpyxl==3.1.5
+# sqlite3 is Python stdlib — no extra dependency needed for the database layer
